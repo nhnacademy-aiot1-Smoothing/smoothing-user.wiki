@@ -38,7 +38,7 @@
 * [개발 명세서](https://docs.google.com/spreadsheets/d/1aaDxpqLYVeSZnNgx8e-3ZJBiAGD4tr264QIJBLwbnSQ/edit#gid=703934155)
 * [Figma](https://www.figma.com/files/project/220498831/Team-project?fuid=1103585150493243057)
 
-### 04
+### 04 Role
 * 프로젝트 규칙
 * Git Convention
 * 이슈 생성 및 브랜치 방식
