@@ -34,7 +34,7 @@
 
 ### 03 개발 노트
 * API 목록
-* 스크럼 회의록
+* [스크럼 회의록](https://github.com/nhnacademy-aiot1-Smoothing/DocumentArchive/tree/main/src/main/java/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 * [개발 명세서](https://docs.google.com/spreadsheets/d/1aaDxpqLYVeSZnNgx8e-3ZJBiAGD4tr264QIJBLwbnSQ/edit#gid=703934155)
 * [Figma](https://www.figma.com/files/project/220498831/Team-project?fuid=1103585150493243057)
 
